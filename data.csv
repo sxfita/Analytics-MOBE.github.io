@@ -1,4 +1,4 @@
-screen,feature_id,feature_name,component,group_id,group_label,zone_x,zone_y,zone_w,zone_h,month,users,events
+﻿screen,feature_id,feature_name,component,group_id,group_label,zone_x,zone_y,zone_w,zone_h,month,users,events
 home,header_empresa,Seleccionar empresa,Header,header,Header,6.7,4.5,72.0,3.8,Dic 2025,1366,17688
 home,header_empresa,Seleccionar empresa,Header,header,Header,6.7,4.5,72.0,3.8,Ene 2026,1407,19249
 home,header_empresa,Seleccionar empresa,Header,header,Header,6.7,4.5,72.0,3.8,Feb 2026,1369,18792
@@ -328,3 +328,41 @@ home,banner_29,Pagá ARCA sin vueltas 📲,Recomendaciones,banners,Banners,,,,,J
 home,banner_30,📌 Servicios al día,Recomendaciones,banners,Banners,,,,,Jul 2026,40,45
 home,banner_23,Con Echeqs es más fácil 😉,Recomendaciones,banners,Banners,,,,,Jul 2026,26,33
 home,banner_9,🔔 Pagá tus servicios en minutos,Recomendaciones,banners,Banners,,,,,Jul 2026,3,3
+home,qa_transferir,Transferir dinero,Quick Access,qa,Quick Access,6.7,19.4,17.8,5.7,Ago 2026,5243,56877
+home,qa_token,Token,Quick Access,qa,Quick Access,52.8,19.4,17.8,5.7,Ago 2026,3067,17732
+home,qa_mas,Más opciones,Quick Access,qa,Quick Access,75.6,19.4,17.8,5.7,Ago 2026,3100,9067
+home,qa_pagar,Pagar servicio,Quick Access,qa,Quick Access,29.6,19.4,17.8,5.7,Ago 2026,2254,8500
+home,qa_echeq,Echeq (QA),Quick Access,qa,Quick Access,,,,,Ago 2026,844,4215
+home,qa_solicitar,Solicitar acuerdo,Quick Access,qa,Quick Access,,,,,Ago 2026,174,250
+home,nav_menu,Menú (Nav),Nav Bar,nav,Nav Bar,75,95.6,25,4.4,Ago 2026,6231,39191
+home,nav_aprobaciones,Aprobaciones (Nav),Nav Bar,nav,Nav Bar,50,95.6,25,4.4,Ago 2026,1450,4014
+home,nav_cuentas,Cuentas (Nav),Nav Bar,nav,Nav Bar,25,95.6,25,4.4,Ago 2026,1614,2778
+home,nav_inicio,Inicio (Nav),Nav Bar,nav,Nav Bar,0,95.6,25,4.4,Ago 2026,163,209
+home,cuenta_principal,Cuenta principal,Cuentas,cuentas,Cuentas,6.7,8.3,75.6,9.6,Ago 2026,3763,19625
+home,aliascbu,Alias / CBU,Cuentas,cuentas,Cuentas,11.1,14.7,66.7,2.3,Ago 2026,1794,3256
+home,cuenta_secundaria,Cuenta secundaria,Cuentas,cuentas,Cuentas,,,,,Ago 2026,1030,4194
+home,ocultar_saldo,Ocultar saldo,Cuentas,cuentas,Cuentas,80,8.8,8.3,2.2,Ago 2026,587,1841
+home,mostrar_saldo,Mostrar saldo,Cuentas,cuentas,Cuentas,,,,,Ago 2026,540,1755
+home,mas_cuentas,Más cuentas,Cuentas,cuentas,Cuentas,,,,,Ago 2026,36,197
+home,todos_movimientos,Ver todos los movimientos,Últimos movim.,movim,Últimos movim.,11.1,73.9,77.5,3.0,Ago 2026,3095,13256
+home,detalle_movimiento,Detalle de movimiento,Últimos movim.,movim,Últimos movim.,6.7,46.9,86.7,25.8,Ago 2026,2126,6632
+home,aprobaciones,Bandeja de aprobaciones,Aprobaciones,aprob,Aprobaciones,6.7,27.4,86.7,6.0,Ago 2026,3464,21886
+home,header_empresa,Seleccionar empresa,Header,header,Header,6.7,4.5,72,3.8,Ago 2026,1393,20880
+home,tu_ejecutivo,Tu ejecutivo,Datos del ejecutivo,ejecutivo,Datos del ejecutivo,6.7,79.4,86.7,5.0,Ago 2026,731,975
+home,copiar_telefono,Copiar teléfono,Datos del ejecutivo,ejecutivo,Datos del ejecutivo,6.7,85.3,86.7,4.1,Ago 2026,94,120
+home,copiar_mail,Copiar mail,Datos del ejecutivo,ejecutivo,Datos del ejecutivo,6.7,89.9,86.7,3.8,Ago 2026,89,114
+menu,m_cerrar_sesion,Cerrar sesión,Menú,menu_otros,Otros,6.7,83.9,86.7,6.1,Ago 2026,2720,22648
+menu,m_token,Token,Menú,menu_perfil,Perfil y seguridad,6.7,58.3,86.7,6.5,Ago 2026,2007,5872
+menu,m_echeq,Echeq,Menú,menu_ops,Operaciones,6.7,32.6,86.7,6.5,Ago 2026,1285,5460
+menu,m_transferencia,Transferencia individual,Menú,menu_ops,Operaciones,6.7,19.7,86.7,6.5,Ago 2026,1161,2421
+menu,m_pago_servicios,Pago de servicios,Menú,menu_ops,Operaciones,6.7,26.1,86.7,6.5,Ago 2026,754,1386
+menu,m_cambiar_empresa,Cambiar empresa,Menú,menu_perfil,Perfil y seguridad,6.7,51.8,86.7,6.5,Ago 2026,118,1041
+menu,m_acuerdos,Acuerdos,Menú,menu_ops,Operaciones,6.7,39.1,86.7,4.1,Ago 2026,527,859
+menu,m_seguridad,Seguridad,Menú,menu_perfil,Perfil y seguridad,6.7,64.7,86.7,6.5,Ago 2026,506,719
+menu,m_atencion_virtual,Atención Virtual,Menú,menu_atencion,Atención al cliente,6.7,77.4,86.7,4.5,Ago 2026,268,380
+home,banner_21,CUENTA REMUNERADA ✅,Recomendaciones,banners,Banners,,,,,Ago 2026,143,181
+home,banner_9,🔔 Pagá tus servicios en minutos,Recomendaciones,banners,Banners,,,,,Ago 2026,133,175
+home,banner_27,Activá tu token y prevení estafas,Recomendaciones,banners,Banners,,,,,Ago 2026,131,183
+home,banner_28,📥 Administrá tus Echeqs,Recomendaciones,banners,Banners,,,,,Ago 2026,24,31
+home,banner_29,Pagá ARCA sin vueltas 📲,Recomendaciones,banners,Banners,,,,,Ago 2026,15,17
+home,recomendaciones,Recomendaciones,Recomendaciones,recos,Recomendaciones,6.7,37.0,86.7,6.8,Ago 2026,446,587
