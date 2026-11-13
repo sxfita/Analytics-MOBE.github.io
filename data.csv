@@ -409,3 +409,45 @@ home,banner_34,💼 Una forma simple de cobrar,Recomendaciones,banners,Banners,,
 home,banner_35,El empujón que necesitás,Recomendaciones,banners,Banners,,,,,Sep 2026,1,1
 home,banner_36,Solicitá tu plazo fijo,Recomendaciones,banners,Banners,,,,,Sep 2026,1,1
 home,banner_37,Transferencias Masivas ⚡️,Recomendaciones,banners,Banners,,,,,Sep 2026,1,1
+home,qa_transferir,Transferir dinero,Quick Access,qa,Quick Access,6.7,19.4,17.8,5.7,Oct 2026,5474,66856
+home,qa_token,Token,Quick Access,qa,Quick Access,52.8,19.4,17.8,5.7,Oct 2026,3114,17743
+home,qa_mas,Más opciones,Quick Access,qa,Quick Access,75.6,19.4,17.8,5.7,Oct 2026,3349,10227
+home,qa_pagar,Pagar servicio,Quick Access,qa,Quick Access,29.6,19.4,17.8,5.7,Oct 2026,2366,9475
+home,qa_echeq,Echeq (QA),Quick Access,qa,Quick Access,,,,,Oct 2026,895,4713
+home,qa_solicitar,Solicitar acuerdo,Quick Access,qa,Quick Access,,,,,Oct 2026,160,238
+home,nav_menu,Menú (Nav),Nav Bar,nav,Nav Bar,75.0,95.6,25.0,4.4,Oct 2026,6480,41423
+home,nav_aprobaciones,Aprobaciones (Nav),Nav Bar,nav,Nav Bar,50.0,95.6,25.0,4.4,Oct 2026,1645,4642
+home,nav_cuentas,Cuentas (Nav),Nav Bar,nav,Nav Bar,25.0,95.6,25.0,4.4,Oct 2026,1800,3241
+home,nav_inicio,Inicio (Nav),Nav Bar,nav,Nav Bar,0.0,95.6,25.0,4.4,Oct 2026,197,249
+home,cuenta_principal,Cuenta principal,Cuentas,cuentas,Cuentas,6.7,8.3,75.6,9.6,Oct 2026,4126,22930
+home,cuenta_secundaria,Cuenta secundaria,Cuentas,cuentas,Cuentas,,,,,Oct 2026,1146,5159
+home,aliascbu,Alias / CBU,Cuentas,cuentas,Cuentas,11.1,14.7,66.7,2.3,Oct 2026,1947,3719
+home,ocultar_saldo,Ocultar saldo,Cuentas,cuentas,Cuentas,80.0,8.8,8.3,2.2,Oct 2026,646,1986
+home,mostrar_saldo,Mostrar saldo,Cuentas,cuentas,Cuentas,,,,,Oct 2026,592,1911
+home,mas_cuentas,Más cuentas,Cuentas,cuentas,Cuentas,,,,,Oct 2026,33,181
+home,detalle_movimiento,Detalle de movimiento,Últimos movim.,movim,Últimos movim.,6.7,46.9,86.7,25.8,Oct 2026,2271,7158
+home,todos_movimientos,Ver todos los movimientos,Últimos movim.,movim,Últimos movim.,11.1,73.9,77.5,3.0,Oct 2026,3215,14494
+home,aprobaciones,Bandeja de aprobaciones,Aprobaciones,aprob,Aprobaciones,6.7,27.4,86.7,6.0,Oct 2026,3868,27376
+home,header_empresa,Seleccionar empresa,Header,header,Header,6.7,4.5,72.0,3.8,Oct 2026,1491,24237
+home,tu_ejecutivo,Tu ejecutivo,Datos del ejecutivo,ejecutivo,Datos del ejecutivo,6.7,79.4,86.7,5.0,Oct 2026,702,954
+home,copiar_telefono,Copiar teléfono,Datos del ejecutivo,ejecutivo,Datos del ejecutivo,6.7,85.3,86.7,4.1,Oct 2026,95,107
+home,copiar_mail,Copiar mail,Datos del ejecutivo,ejecutivo,Datos del ejecutivo,6.7,89.9,86.7,3.8,Oct 2026,71,82
+menu,m_transferencia,Transferencia individual,Menú,menu_ops,Operaciones,6.7,19.7,86.7,6.5,Oct 2026,1490,3311
+menu,m_echeq,Echeq,Menú,menu_ops,Operaciones,6.7,32.6,86.7,6.5,Oct 2026,1284,5810
+menu,m_pago_servicios,Pago de servicios,Menú,menu_ops,Operaciones,6.7,26.1,86.7,6.5,Oct 2026,850,1538
+menu,m_acuerdos,Acuerdos,Menú,menu_ops,Operaciones,6.7,39.1,86.7,4.1,Oct 2026,537,835
+menu,m_cambiar_empresa,Cambiar empresa,Menú,menu_perfil,Perfil y seguridad,6.7,51.8,86.7,6.5,Oct 2026,102,1091
+menu,m_token,Token,Menú,menu_perfil,Perfil y seguridad,6.7,58.3,86.7,6.5,Oct 2026,2017,5566
+menu,m_seguridad,Seguridad,Menú,menu_perfil,Perfil y seguridad,6.7,64.7,86.7,6.5,Oct 2026,530,877
+menu,m_atencion_virtual,Atención Virtual,Menú,menu_atencion,Atención al cliente,6.7,77.4,86.7,4.5,Oct 2026,352,499
+menu,m_cerrar_sesion,Cerrar sesión,Menú,menu_otros,Otros,6.7,83.9,86.7,6.1,Oct 2026,2712,24007
+home,recomendaciones,Recomendaciones,Recomendaciones,recos,Recomendaciones,6.7,37.0,86.7,6.8,Oct 2026,411,602
+home,banner_27,Activá tu token y prevení estafas,Recomendaciones,banners,Banners,,,,,Oct 2026,216,366
+home,banner_21,CUENTA REMUNERADA ✅,Recomendaciones,banners,Banners,,,,,Oct 2026,119,156
+home,banner_38,Resolvé ARCA online 📅,Recomendaciones,banners,Banners,,,,,Oct 2026,1,1
+home,banner_39,⏱️ Ahorrá tiempo al depositar echeqs,Recomendaciones,banners,Banners,,,,,Oct 2026,15,15
+home,banner_40,💼 Sumá una forma ágil de cobrar,Recomendaciones,banners,Banners,,,,,Oct 2026,1,1
+home,banner_41,📅 ¿Tenés que pagar ARCA?,Recomendaciones,banners,Banners,,,,,Oct 2026,1,1
+home,banner_31,📱 Pagá ARCA desde tu cuenta,Recomendaciones,banners,Banners,,,,,Oct 2026,1,1
+home,banner_32,📲 Pagá tus servicios online.,Recomendaciones,banners,Banners,,,,,Oct 2026,20,22
+home,banner_42,📲 Poné al día los servicios de tu negocio,Recomendaciones,banners,Banners,,,,,Oct 2026,37,39
