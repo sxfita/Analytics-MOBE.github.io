@@ -451,3 +451,43 @@ home,banner_41,📅 ¿Tenés que pagar ARCA?,Recomendaciones,banners,Banners,,,,
 home,banner_31,📱 Pagá ARCA desde tu cuenta,Recomendaciones,banners,Banners,,,,,Oct 2026,1,1
 home,banner_32,📲 Pagá tus servicios online.,Recomendaciones,banners,Banners,,,,,Oct 2026,20,22
 home,banner_42,📲 Poné al día los servicios de tu negocio,Recomendaciones,banners,Banners,,,,,Oct 2026,37,39
+home,qa_transferir,Transferir dinero,Quick Access,qa,Quick Access,6.7,19.4,17.8,5.7,Nov 2026,5538,65108
+home,qa_token,Token,Quick Access,qa,Quick Access,52.8,19.4,17.8,5.7,Nov 2026,3241,16983
+home,qa_mas,Más opciones,Quick Access,qa,Quick Access,75.6,19.4,17.8,5.7,Nov 2026,3747,10704
+home,qa_pagar,Pagar servicio,Quick Access,qa,Quick Access,29.6,19.4,17.8,5.7,Nov 2026,2571,10573
+home,qa_echeq,Echeq (QA),Quick Access,qa,Quick Access,,,,,Nov 2026,951,4423
+home,qa_solicitar,Solicitar acuerdo,Quick Access,qa,Quick Access,,,,,Nov 2026,191,268
+home,nav_menu,Menú (Nav),Nav Bar,nav,Nav Bar,75.0,95.6,25.0,4.4,Nov 2026,6780,41090
+home,nav_aprobaciones,Aprobaciones (Nav),Nav Bar,nav,Nav Bar,50.0,95.6,25.0,4.4,Nov 2026,1851,5270
+home,nav_cuentas,Cuentas (Nav),Nav Bar,nav,Nav Bar,25.0,95.6,25.0,4.4,Nov 2026,1898,3250
+home,nav_inicio,Inicio (Nav),Nav Bar,nav,Nav Bar,0.0,95.6,25.0,4.4,Nov 2026,171,204
+home,cuenta_principal,Cuenta principal,Cuentas,cuentas,Cuentas,6.7,8.3,75.6,9.6,Nov 2026,4198,22456
+home,aliascbu,Alias / CBU,Cuentas,cuentas,Cuentas,11.1,14.7,66.7,2.3,Nov 2026,2010,3744
+home,cuenta_secundaria,Cuenta secundaria,Cuentas,cuentas,Cuentas,,,,,Nov 2026,1162,5396
+home,ocultar_saldo,Ocultar saldo,Cuentas,cuentas,Cuentas,80.0,8.8,8.3,2.2,Nov 2026,732,2128
+home,mostrar_saldo,Mostrar saldo,Cuentas,cuentas,Cuentas,,,,,Nov 2026,669,2041
+home,mas_cuentas,Más cuentas,Cuentas,cuentas,Cuentas,,,,,Nov 2026,40,251
+home,todos_movimientos,Ver todos los movimientos,Últimos movim.,movim,Últimos movim.,11.1,73.9,77.5,3.0,Nov 2026,3338,14116
+home,detalle_movimiento,Detalle de movimiento,Últimos movim.,movim,Últimos movim.,6.7,46.9,86.7,25.8,Nov 2026,2226,6714
+home,aprobaciones,Bandeja de aprobaciones,Aprobaciones,aprob,Aprobaciones,6.7,27.4,86.7,6.0,Nov 2026,4007,26993
+home,header_empresa,Seleccionar empresa,Header,header,Header,6.7,4.5,72.0,3.8,Nov 2026,1569,24321
+home,tu_ejecutivo,Tu ejecutivo,Datos del ejecutivo,ejecutivo,Datos del ejecutivo,6.7,79.4,86.7,5.0,Nov 2026,950,1303
+home,copiar_telefono,Copiar teléfono,Datos del ejecutivo,ejecutivo,Datos del ejecutivo,6.7,85.3,86.7,4.1,Nov 2026,134,155
+home,copiar_mail,Copiar mail,Datos del ejecutivo,ejecutivo,Datos del ejecutivo,6.7,89.9,86.7,3.8,Nov 2026,122,152
+menu,m_cerrar_sesion,Cerrar sesión,Menú,menu_otros,Otros,6.7,83.9,86.7,6.1,Nov 2026,2839,23960
+menu,m_echeq,Echeq,Menú,menu_ops,Operaciones,6.7,32.6,86.7,6.5,Nov 2026,1270,5465
+menu,m_token,Token,Menú,menu_perfil,Perfil y seguridad,6.7,58.3,86.7,6.5,Nov 2026,2022,5362
+menu,m_transferencia,Transferencia individual,Menú,menu_ops,Operaciones,6.7,19.7,86.7,6.5,Nov 2026,1640,3638
+menu,m_pago_servicios,Pago de servicios,Menú,menu_ops,Operaciones,6.7,26.1,86.7,6.5,Nov 2026,920,1553
+menu,m_seguridad,Seguridad,Menú,menu_perfil,Perfil y seguridad,6.7,64.7,86.7,6.5,Nov 2026,629,1038
+menu,m_acuerdos,Acuerdos,Menú,menu_ops,Operaciones,6.7,39.1,86.7,4.1,Nov 2026,664,1007
+menu,m_cambiar_empresa,Cambiar empresa,Menú,menu_perfil,Perfil y seguridad,6.7,51.8,86.7,6.5,Nov 2026,116,990
+menu,m_atencion_virtual,Atención Virtual,Menú,menu_atencion,Atención al cliente,6.7,77.4,86.7,4.5,Nov 2026,320,432
+home,banner_27,Activá tu token y prevení estafas,Recomendaciones,banners,Banners,,,,,Nov 2026,243,392
+home,banner_21,CUENTA REMUNERADA ✅,Recomendaciones,banners,Banners,,,,,Nov 2026,110,142
+home,banner_43,✍️ Escalá tus pagos con echeqs,Recomendaciones,banners,Banners,,,,,Nov 2026,2,2
+home,banner_44,"✍️ Pagá con echeqs, sin papeles",Recomendaciones,banners,Banners,,,,,Nov 2026,10,10
+home,banner_45,📅 Vencimientos de ARCA de noviembre,Recomendaciones,banners,Banners,,,,,Nov 2026,22,22
+home,banner_46,"📥 Más echeqs, menos gestión",Recomendaciones,banners,Banners,,,,,Nov 2026,10,10
+home,banner_47,"📥 Tus echeqs, acreditados online",Recomendaciones,banners,Banners,,,,,Nov 2026,100,121
+home,recomendaciones,Recomendaciones,Recomendaciones,recos,Recomendaciones,6.7,37.0,86.7,6.8,Nov 2026,497,699
